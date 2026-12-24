@@ -22,7 +22,7 @@ The HUD entries and other module names are currently UI toggles/catalogue entrie
 4. Double-click `BUILD.bat`, or run `gradlew.bat clean build`.
 5. The expected output is `build/libs/NEX-Client-1.0.0.jar`.
 
-The wrapper scripts bootstrap Gradle 8.14.3 into the user's cache; they do not bundle a Gradle wrapper JAR. Fabric Loom and Minecraft dependencies are downloaded by Gradle on first build.
+The wrapper scripts bootstrap Gradle 9.2.0 into the user's cache; they do not bundle a Gradle wrapper JAR. Fabric Loom and Minecraft dependencies are downloaded by Gradle on first build.
 
 Install Fabric Loader for Minecraft 1.21.11 and place the resulting mod JAR into the `.minecraft/mods` directory. Use a matching Fabric API release if required by the runtime dependencies.
 

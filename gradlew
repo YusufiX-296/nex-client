@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
 set -eu
-VERSION=8.14.3
+VERSION=9.2.0
 CACHE="${HOME}/.cache/nexclient-gradle"
 HOME_DIR="$CACHE/gradle-$VERSION"
 if [ ! -x "$HOME_DIR/bin/gradle" ]; then

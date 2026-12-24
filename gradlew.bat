@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "GRADLE_VERSION=8.14.3"
+set "GRADLE_VERSION=9.2.0"
 set "TOOLS_DIR=%LOCALAPPDATA%\NEXClientBuildTools"
 set "GRADLE_HOME=%TOOLS_DIR%\gradle-%GRADLE_VERSION%"
 if not exist "%GRADLE_HOME%\bin\gradle.bat" (
